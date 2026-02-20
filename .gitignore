@@ -1,0 +1,37 @@
+# Generated data (recreate with: python build_data.py)
+data/rna.npy
+data/cnv.npy
+data/drug_graphs.pt
+data/cell_order.csv
+data/drug_order.csv
+data/sensitivity_index_list.npy
+data/resistant_index_list.npy
+drug_fea.npy
+dict.npy
+
+# Downloaded checkpoints (see README for URLs)
+all_checkpoints/
+
+# Downloaded GDSC source data (see README)
+cell_data/GDSC/
+
+# Trained model weights
+save_model/
+
+# Generated outputs
+*.png
+*.pdf
+baseline_tables.tex
+drug_distribution_analysis.csv
+
+# Python
+__pycache__/
+*.pyc
+
+# OS
+.DS_Store
+
+# Scratch / working files
+baseline.py
+per_drug.py
+perdrug3
