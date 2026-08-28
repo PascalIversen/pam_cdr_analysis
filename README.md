@@ -67,7 +67,8 @@ predictions/preds_pub_*.npz        saved test predictions, ten runs
 cell_data/                         the released label files, unmodified
 drug_process/                      the released SMILES and drug graphs
 build_data.py                      rebuilds the omics matrices from GDSC
-model_0529.py, main_*.py           the released model and training scripts, patched
+model_0529.py, main_0529.py        the released model and training script, repaired
+main_lco.py                        our leave-cell-line-out variant; the authors released none
 baselines.py                       the original single-split baseline script
 plot_sensitivity.py                the figure
 ```
