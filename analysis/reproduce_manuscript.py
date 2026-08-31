@@ -271,6 +271,12 @@ def main():
              "56 to 61" if protocol == "rand" else "53 to 71")
         line("  median test pairs per drug", int(np.median(sizes)), 11 if protocol == "rand" else 12, 0)
         line("  median minority class", int(np.median(minority)), 2, 0)
+        q = lambda a: "/".join(str(int(v)) for v in
+                               (np.min(a), np.percentile(a, 25), np.median(a),
+                                np.percentile(a, 75), np.max(a)))
+        line("  test pairs per drug, min/Q1/med/Q3/max", q(sizes),
+             "2/7/11/17/34" if protocol == "rand" else "2/7/12/17/34")
+        line("  minority class, min/Q1/med/Q3/max", q(minority), "1/1/2/4/12")
 
         if protocol == "rand":
             # null distribution of the macro per-drug AUC, and its power
